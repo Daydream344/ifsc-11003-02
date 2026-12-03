@@ -20,7 +20,6 @@ body {
   padding: 0;
   line-height: 1.7;
 
-  /* subtle dreamy texture */
   background-image:
     radial-gradient(var(--glow) 1px, transparent 1px),
     radial-gradient(var(--shadow) 1px, transparent 1px);
@@ -116,8 +115,32 @@ section {
   padding: 1.5rem;       /* was 2rem — tighter interior spacing */
 }
 
-section.characters img {
-  margin: 1rem auto;
-  position:absolute;
+main{
+  width:80%;
+  max-width:1200px;
+  margin:auto;
 }
 
+.character-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  justify-content:center;
+}
+
+.character-card{
+  width:250px;
+  padding:15px;
+  border:1px solid #ccc;
+  border-radius:10px;
+  background:white;
+  box-shadow: 0 4px 8px rgba(0,0,0,.15);
+  text-align:justify;
+}
+
+.character-card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  border-radius:8px;
+}
