@@ -116,6 +116,8 @@ section {
   padding: 1.5rem;       /* was 2rem — tighter interior spacing */
 }
 
-section img {
+section.characters img {
   margin: 1rem auto;
+  position:absolute;
 }
+
