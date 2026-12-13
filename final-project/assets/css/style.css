@@ -59,14 +59,6 @@ section {
   border-radius: 6px;
 }
 
-a {
-  color: var(--twilight-blue);
-  font-weight: bold;
-  text-decoration: none;
-  border-bottom: 2px solid var(--amber);
-  transition: 0.3s ease;
-}
-
 a:hover {
   color: var(--rose);
   border-bottom-color: var(--rose);
@@ -144,7 +136,7 @@ main{
   border-radius:8px;
 }
 img{
-    max-width:70%;
+    max-width:60%;
 }
 .container{
     margin:40px auto;
@@ -173,4 +165,9 @@ img{
 .slick-autoplay-toggle-button:focus 
 {
     color:black;
+}
+
+a:focus {
+  outline: 3px dotted var(--amber);
+  outline-offset: 2px;
 }
