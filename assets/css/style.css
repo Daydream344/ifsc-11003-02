@@ -1,3 +1,16 @@
 body{
     background-color:aquamarine;
 }
+
+section {
+    max-width: 900px;
+}
+ 
+h3 {
+    margin-top: 2rem;
+    color: #4a7c59;
+}
+ 
+p {
+    line-height: 1.6;
+}
