@@ -51,9 +51,9 @@ header.primary h1 {
 
 section {
   background: white;
-  margin: 2rem auto;
-  padding: 2rem;
-  width: min(800px, 90%);
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  width: min(900px, 95%);
   border: 2px solid var(--twilight-blue);
   box-shadow: 0 6px 0 var(--rose);
   border-radius: 6px;
@@ -102,10 +102,6 @@ img {
   height: auto;
 }
 
-section {
-  margin: 1.5rem auto;   /* was 2rem — reduces vertical white space */
-  padding: 1.5rem;       /* was 2rem — tighter interior spacing */
-}
 
 main{
   width:80%;
@@ -113,7 +109,8 @@ main{
   margin:auto;
 }
 
-.character-grid{
+/* character grid styling */
+#character-grid{
   display:flex;
   flex-wrap:wrap;
   gap:20px;
@@ -121,12 +118,18 @@ main{
 }
 
 .character-card{
-  padding:15px;
+  padding:20px;
   border:1px solid #ccc;
-  border-radius:10px;
+  border-radius:12px;
   background:white;
-  box-shadow: 0 4px 8px rgba(0,0,0,.15);
-  text-align:justify;
+  box-shadow:0 4px 10px rgba(0,0,0,.15);
+  text-align:left;
+  transition:transform .2s ease;
+}
+
+.character-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
 }
 
 .character-card img{
@@ -171,3 +174,41 @@ a:focus {
   outline: 3px dotted var(--amber);
   outline-offset: 2px;
 }
+/* footer styling */
+footer{
+  background:#a84a5f;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+}
+
+footer a{
+  color:#ffd9e2;
+}
+
+
+/* table styling */
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:20px;
+}
+
+th{
+  background:var(--rose);
+  color:white;
+  padding:12px;
+  text-align:left;
+}
+
+td{
+  padding:10px;
+  border-bottom:1px solid #ddd;
+}
+
+tr:nth-child(even){
+  background:#f8f8f8;
+}
+
+
